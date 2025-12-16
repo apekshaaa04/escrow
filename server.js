@@ -132,6 +132,15 @@ wss.on("connection", ws => {
   });
 });
 
+<<<<<<< HEAD
 server.listen(5000, () =>
   console.log("Open Login Page → http://localhost:5000")
 );
+=======
+const PORT = process.env.PORT || 5000;
+
+server.listen(PORT, () =>
+  console.log(`Server running on port ${PORT}`)
+);
+
+>>>>>>> 256031ee644f672e97b07147bd2668d2bfe06878
